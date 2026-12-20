@@ -1,5 +1,5 @@
 // Carga simples da base de exemplo
-LOAD CSV WITH HEADERS FROM 'https://raw.githubusercontent.com/SEU_USUARIO/recomendacao-musicas-neo4j/main/data/musicas.csv' AS row
+LOAD CSV WITH HEADERS FROM 'https://raw.githubusercontent.com/WallacyOliveira/recomendacao-musicas-neo4j/main/data/musicas.csv' AS row
 MERGE (u:Usuario {nome: row.usuario})
 MERGE (a:Artista {nome: row.artista})
 MERGE (g:Genero {nome: row.genero})
